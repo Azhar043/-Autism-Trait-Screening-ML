@@ -1,10 +1,3 @@
-"""
-Autism Trait Screening - beginner-friendly machine learning project
-Run: python autism_screening.py
-Place Autism_traits_data.csv in the same folder as this script.
-This is an educational classification exercise, NOT a clinical diagnostic tool.
-"""
-
 import pandas as pd
 import numpy as np
 import matplotlib.pyplot as plt
